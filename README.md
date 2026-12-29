@@ -4,19 +4,20 @@
 
 I build practical software applications using Python, backend technologies, databases, REST APIs, and AI integrations. I enjoy solving problems, learning new technologies, and turning ideas into working products.
 
-\<p align="left">
-&#x20; \<a href="[https://pujarani-portfolio.onrender.com](https://pujarani-portfolio.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-DC143C?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/pujababa](https://github.com/pujababa)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/pujaraninayak/](https://www.linkedin.com/in/pujaraninayak/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://pujarani-portfolio.onrender.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/pujaraninayak/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:npuja3800@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
+
 
 ## 🎓 Engineering Snapshot
 
@@ -48,54 +49,54 @@ I build practical software applications using Python, backend technologies, data
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
 **Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
 **Backend Development**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge"/>
+</p>
 
 **Databases**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
 
 **AI & Integrations**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/LLM%20Integration-6741D9?style=for-the-badge](https://img.shields.io/badge/LLM%20Integration-6741D9?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Prompt%20Engineering-FF6F61?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-FF6F61?style=for-the-badge)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLM%20Integration-6741D9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-FF6F61?style=for-the-badge"/>
+</p>
 
 **Tools & Deployment**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
+</p>
 
 ---
 
@@ -148,7 +149,7 @@ An AI-powered podcast assistant designed to improve podcast accessibility throug
 
 **Tech Stack:** Python, Flask, JavaScript, SQLite, Gemini API, Sarvam AI, Edge TTS.
 
-🔗 [**Live Demo**](YOUR_PODCAST_BUDDY_LIVE_URL) | [**GitHub Repository**](YOUR_PODCAST_BUDDY_GITHUB_URL)
+🔗 [**Live Demo**](https://podcast-buddy.onrender.com) | [**GitHub Repository**](https://github.com/pujababa/podcast-buddy)
 
 ### 🌐 4. Personal Developer Portfolio
 
@@ -195,22 +196,22 @@ A personal portfolio showcasing my technical skills, projects, education, and de
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pujababa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=pujababa\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pujababa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pujababa\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pujababa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pujababa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=pujababa&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=pujababa\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=pujababa&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=pujababa&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=pujababa\&theme=tokyo-night\&hide_border=true)" alt="Contribution Graph"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pujababa&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+</p>
 
 ---
 
@@ -218,16 +219,19 @@ A personal portfolio showcasing my technical skills, projects, education, and de
 
 I'm open to opportunities in Software Engineering, Backend Development, and Full Stack Development.
 
-\<p align="left">   \<a href="[https://pujarani-portfolio.onrender.com](https://pujarani-portfolio.onrender.com)">Portfolio\</a> •   \<a href="[https://www.linkedin.com/in/pujaraninayak/](https://www.linkedin.com/in/pujaraninayak/)">LinkedIn\</a> •   \<a href="[https://github.com/pujababa](https://github.com/pujababa)">GitHub\</a> \</p>
-
-📧 **Email:** [npuja3800@gmail.com](mailto\:npuja3800@gmail.com)
+<p align="center">
+  <a href="https://pujarani-portfolio.onrender.com">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/pujaraninayak/">LinkedIn</a> •
+  <a href="https://github.com/pujababa">GitHub</a> •
+  <a href="mailto:npuja3800@gmail.com">Email</a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>“Build with purpose. Learn continuously. Create meaningful impact.”\</b>
-\</p>
+<p align="center">
+  <b>“Build with purpose. Learn continuously. Create meaningful impact.”</b>
+</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
